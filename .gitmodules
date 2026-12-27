@@ -20,7 +20,7 @@
 [submodule "medsim"]
 	path = medsim
 	url = https://github.com/Data-Wise/medsim
-	branch = dev
+	branch = main
 [submodule "missingmed"]
 	path = missingmed
 	url = https://github.com/Data-Wise/missingmed
